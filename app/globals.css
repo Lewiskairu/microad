@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy-primary: #0A0F2C;
+  --color-navy-secondary: #1E2642;
+  --color-gold-light: #C9A84C;
+  --color-gold-dark: #9B7E36;
+  --font-display: var(--font-cormorant);
+  --font-body: var(--font-dm-sans);
+}
+
+:root {
+  --navy-primary: #0A0F2C;
+  --navy-secondary: #1E2642;
+  --gold-light: #C9A84C;
+  --gold-dark: #9B7E36;
+  --gold-gradient: linear-gradient(135deg, #C9A84C, #9B7E36);
+  --text-primary: #F8F8F8;
+  --text-muted: rgba(248, 248, 248, 0.6);
+  --border-gold: 1px solid rgba(201, 168, 76, 0.3);
+  --section-padding: 120px 0;
+  --background: #0A0F2C;
+  --foreground: #F8F8F8;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities for reusing styles across components */
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(201, 168, 76, 0.4);
+  }
+}
